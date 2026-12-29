@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>モデレーター ポートフォリオ</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;--bg:#08070a;--card:#141015;--ink:#f6f1f2;--sub:#bcaeb2;--line:#4a1620;--accent:#ff2a45;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{min-height:100%;background:radial-gradient(circle at 85% 0,rgba(255,30,60,.28),transparent 45%),linear-gradient(rgba(255,42,69,.07) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,42,69,.07) 1px,transparent 1px) 0 0/32px 32px,var(--bg);color:var(--ink);font:400 16px/1.9 "Zen Kaku Gothic New","Hiragino Sans",sans-serif}
+main{max-width:860px;margin:auto;padding:56px 22px 40px}
+h1{font-size:clamp(2rem,7vw,3.6rem);font-weight:900;line-height:1.35;letter-spacing:.01em;text-shadow:0 0 18px rgba(255,42,69,.65)}
+.lead{color:var(--sub);max-width:36em;margin-top:18px}
+.scale{margin-top:40px;border:1px solid var(--accent);border-left-width:8px;background:var(--card);padding:18px 24px;box-shadow:0 0 24px rgba(255,42,69,.35);clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%);display:flex;flex-wrap:wrap;gap:8px 40px;align-items:baseline}
+.scale b{font-size:clamp(2.6rem,11vw,5rem);font-weight:900;line-height:1.2;color:var(--accent);text-shadow:0 0 20px rgba(255,42,69,.7)}
+.scale span{color:var(--sub)}
+h2{font-size:1.4rem;font-weight:900;margin:64px 0 18px;padding-left:14px;border-left:6px solid var(--accent);line-height:1.4}
+dl div{display:grid;grid-template-columns:12em 1fr;gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:900;color:var(--accent)}
+.ticket{background:var(--card);border:1px solid var(--line);overflow:hidden;box-shadow:0 0 24px rgba(255,42,69,.22)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+button{font:inherit;font-weight:500;background:none;border:0;border-bottom:4px solid transparent;color:var(--sub);padding:14px 4px;cursor:pointer}
+button[aria-selected="true"]{color:#fff;background:linear-gradient(transparent,rgba(255,42,69,.35));border-color:var(--accent);font-weight:900}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.panel{padding:24px;min-height:9em}
+.contact{margin-top:64px;background:var(--card);border:1px solid var(--accent);border-radius:10px;padding:28px;box-shadow:0 0 24px rgba(255,42,69,.35)}
+.contact strong{display:block;font-size:1.3rem}
+.contact a{color:var(--accent);font-weight:900;overflow-wrap:anywhere}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.skills section{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:18px 20px;box-shadow:0 0 18px rgba(255,42,69,.18)}
+.skills h3{font-size:1.05rem;font-weight:900;margin-bottom:8px}
+.skills small{margin-left:8px;color:var(--accent);font-size:.75rem}
+.skills ul{padding-left:1.2em;color:var(--sub)}
+.skills li::marker{color:var(--accent)}
+@media(max-width:600px){dl div{grid-template-columns:1fr}button{font-size:.85rem}}
+</style>
+</head>
+<body>
+<main>
+<h1>双方の話を聞き、<br>証拠とルールで判断する<br>モデレーターです。</h1>
+<p class="lead">Discordサーバーの管理者・モデレーターと、ゲーム内の管理者を経験してきました。通報や異議申し立てへの対応、イベントの企画運営を担当できます。</p>
+<div class="scale"><b>累計20万人</b><span>規模のモデレーション経験</span></div>
+
+<h2>経験</h2>
+<dl>
+<div><dt>Discord運営</dt><dd>管理者兼モデレーターとして、サーバーの運営とモデレーションを担当。</dd></div>
+<div><dt>ゲーム内管理</dt><dd>ゲーム内の管理者として、コミュニティの管理を経験。</dd></div>
+<div><dt>チケット対応</dt><dd>プレイヤーからの通報と異議申し立てに対応。1日6時間、25件以上。</dd></div>
+<div><dt>イベント</dt><dd>イベントの企画と運営。</dd></div>
+<div><dt>活動時間</dt><dd>平日 10:00〜翌2:00</dd></div>
+</dl>
+
+<h2>チケット対応の進め方</h2>
+<div class="ticket">
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true">聞き取り</button>
+<button role="tab" aria-selected="false">証拠の確認</button>
+<button role="tab" aria-selected="false">ルール照合</button>
+<button role="tab" aria-selected="false">判断</button>
+</div>
+<p class="panel" role="tabpanel" aria-live="polite">通報した側と通報された側、双方の話を聞きます。</p>
+</div>
+
+<h2>上位管理者としての経験</h2>
+<dl>
+<div><dt>期間</dt><dd>2025年6月〜</dd></div>
+<div><dt>チーム人数</dt><dd>30人</dd></div>
+<div><dt>KPI管理</dt><dd>上位管理者の立場で、KPIの管理を担当。</dd></div>
+<div><dt>育成・評価</dt><dd>新人モデレーターの研修と指導、スタッフの活動状況の確認と評価、採用面接と選考。</dd></div>
+<div><dt>チーム運営</dt><dd>シフト調整と担当の割り振り、スタッフ会議の進行と情報共有、スタッフ同士のトラブルの仲裁。</dd></div>
+<div><dt>案件の統括</dt><dd>引き継がれた難しい案件の対応、異議申し立ての最終判断、大規模な荒らしや緊急時の指揮。</dd></div>
+<div><dt>基準・監査</dt><dd>処分基準と対応マニュアルの作成・改訂、ログの監査と権限の管理。</dd></div>
+<div><dt>運営との連携</dt><dd>運営への報告と改善提案。</dd></div>
+</dl>
+
+
+
+<h2>対応事例</h2>
+<dl>
+<div><dt>何があったか</dt><dd>ゲーム内で犯罪行為を行うプレイヤーがおり、被害を受けた方から相談を受けました。</dd></div>
+<div><dt>対応</dt><dd>早い段階でチーム内に共有し、被害を受けた方から画面録画とスクリーンショットを提出していただきました。ゲーム内のプロジェクトルールとコミュニティルールに基づき、アクセス禁止処分としました。</dd></div>
+<div><dt>結果</dt><dd>被害の防止につなげることができました。</dd></div>
+</dl>
+
+<div class="contact"><strong>連絡先</strong>Instagram: <a href="https://www.instagram.com/son_son_032" target="_blank" rel="noopener noreferrer">@son_son_032</a><br>Gmail: <a href="mailto:assistantteam03@gmail.com">assistantteam03@gmail.com</a></div>
+</main>
+<script>
+const text=["通報した側と通報された側、双方の話を聞きます。","主張を裏づける証拠を提出してもらい、内容を確認します。","サーバールールとDiscordの利用規約に照らし合わせます。","聞き取りと証拠、ルールにもとづいて対応を判断します。"];
+const tabs=[...document.querySelectorAll('[role=tab]')],panel=document.querySelector('.panel');
+tabs.forEach((t,i)=>t.onclick=()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));panel.textContent=text[i]});
+</script>
+</body>
+</html>
